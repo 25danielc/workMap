@@ -1,0 +1,31 @@
+{
+  "name": "company-star-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive 3D semantic galaxy of companies — embeddings, clustering, and a Three.js planetarium viewer",
+  "scripts": {
+    "pipeline": "node pipeline/run.mjs",
+    "pipeline:merge": "node pipeline/run.mjs merge",
+    "pipeline:embed": "node pipeline/run.mjs embed",
+    "pipeline:cluster": "node pipeline/run.mjs cluster",
+    "pipeline:label": "node pipeline/run.mjs label",
+    "pipeline:umap": "node pipeline/run.mjs umap",
+    "pipeline:neighbors": "node pipeline/run.mjs neighbors",
+    "pipeline:export": "node pipeline/run.mjs export",
+    "fetch:yc": "node pipeline/fetch-yc.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.3.1",
+    "three": "^0.172.0",
+    "umap-js": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
